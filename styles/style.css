@@ -67,9 +67,15 @@ nav {
     position: absolute;
     top: 0;
     text-align: center;
-    padding: 180px 500px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 }
-
+.banner-content .btn{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
 .banner-text {
     text-transform: capitalize;
 }
@@ -100,8 +106,9 @@ nav {
 }
 
 /* main section styles */
-main,
-.footer-container, .copyright{
+main, .banner-content,
+.footer-container,
+.copyright {
     max-width: 1360px;
     margin: 0 auto;
 }
@@ -109,6 +116,7 @@ main,
 section {
     margin-top: 130px;
 }
+
 /* Note section styles */
 .notes,
 .extra {
@@ -219,7 +227,8 @@ section {
 .social-link .my-icon {
     color: #ffffff;
 }
-.copyright p{
+
+.copyright p {
     text-align: center;
     color: #f0f2f5;
     font-size: 16px;
@@ -228,7 +237,8 @@ section {
     padding: 30px;
     opacity: 0.9;
 }
-.copyright .colored-line{
+
+.copyright .colored-line {
     background-color: #30B868;
     height: 0.5px;
     border: none;
